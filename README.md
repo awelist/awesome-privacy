@@ -39,6 +39,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [PrivacyTools.io](https://www.privacytools.io/) – Comprehensive privacy tool recommendations.
 - [Restore Privacy](https://restoreprivacy.com/) – Independent research and reviews of privacy tools.
 - [PRISM Break](https://prism-break.org/) – Tools to opt out of surveillance programs.
+- [XMRList](https://xmrlist.com/) – Directory of businesses that accept Monero, showing each one's KYC policy and Tor access, for paying privately.
 
 ## Privacy Browsers
 
