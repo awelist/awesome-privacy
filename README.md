@@ -99,6 +99,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [SimpleLogin](https://simplelogin.io/) – Email aliasing to protect your real address.
 - [Firefox Relay](https://relay.firefox.com/) – Masked email forwarding.
 - [Anonymized](https://anonymized.io/) – Disposable identity generation.
+- [SnapShrink Tools](https://snapshrink-tools.pages.dev) – Browser-only image toolkit that removes EXIF and GPS metadata by re-encoding photos on-device (EXIF viewer, metadata remover, pixelation redaction, 219+ free image tools); no upload, no account, ad-supported with optional paid packs.
 
 ## Guides & Learning
 
