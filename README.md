@@ -93,6 +93,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Cryptomator](https://cryptomator.org/) – Encrypt files before uploading to the cloud.
 - [Veracrypt](https://www.veracrypt.fr/) – Disk encryption tool for files, partitions, and drives.
 - [Tresorit](https://tresorit.com/) – Encrypted cloud storage for teams and individuals.
+- [Gibbit](https://play.google.com/store/apps/details?id=app.gibbit.share) – Sends photos, files, folders, text, and apps between nearby phones, with optional password-wrapped encryption and no cloud copy.
 
 ## Identity & Metadata Protection
 
