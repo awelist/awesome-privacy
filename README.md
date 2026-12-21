@@ -99,6 +99,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [SimpleLogin](https://simplelogin.io/) – Email aliasing to protect your real address.
 - [Firefox Relay](https://relay.firefox.com/) – Masked email forwarding.
 - [Anonymized](https://anonymized.io/) – Disposable identity generation.
+- [f*ck Data Brokers](https://databrokers.dev/) – MIT-licensed local tool that sends and tracks data-broker privacy-rights requests; no account is required, and it cannot confirm that a broker deleted data.
 
 ## Guides & Learning
 
