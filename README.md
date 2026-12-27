@@ -105,6 +105,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [EFF’s Surveillance Self-Defense](https://ssd.eff.org/) – Digital security tips and tutorials.
 - [Security in a Box](https://securityinabox.org/en/) – Privacy guides for human rights defenders.
 - [Privacy Guides](https://www.privacyguides.org/) – Community-run knowledgebase for staying private.
+- [Qubes OS vs Tails vs Whonix](https://secure-os.org/articles/qubes-vs-tails-vs-whonix/) - Comparison of the three privacy operating systems by threat model (malware, device seizure, traffic analysis, identity linkage), with hardware requirements.
 
 ## Organizations & Advocacy
 
