@@ -1,41 +1,109 @@
-doc "Awesome Name" {
+doc "Awesome Privacy" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1010380944.svg)](https://doi.org/10.5281/zenodo.19681718) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of tools, resources, and knowledge to protect your digital privacy and maintain online anonymity.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | This list is for individuals, developers, journalists, activists, and anyone interested in safeguarding personal information, avoiding surveillance, and understanding privacy in the digital age.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [PrivacyTools.io](https://www.privacytools.io/) – Comprehensive privacy tool recommendations.
+    | - [Restore Privacy](https://restoreprivacy.com/) – Independent research and reviews of privacy tools.
+    | - [PRISM Break](https://prism-break.org/) – Tools to opt out of surveillance programs.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Privacy Browsers" {
+    | - [Tor Browser](https://www.torproject.org/) – Browse anonymously via the Tor network.
+    | - [Brave](https://brave.com/) – Privacy-first browser with built-in ad/tracker blocking.
+    | - [Librewolf](https://librewolf.net/) – Firefox fork focused on security and privacy.
+  }
+
+  section "Search Engines" {
+    | - [DuckDuckGo](https://duckduckgo.com/) – Private search engine with no tracking.
+    | - [Startpage](https://www.startpage.com/) – Google results with enhanced privacy.
+    | - [SearXNG](https://searxng.org/) – Open-source metasearch engine without profiling.
+  }
+
+  section "Privacy-Focused Operating Systems" {
+    | - [Tails](https://tails.boum.org/) – Live OS for anonymous browsing and communication.
+    | - [Qubes OS](https://www.qubes-os.org/) – Security through compartmentalization.
+    | - [Whonix](https://www.whonix.org/) – OS designed for anonymity using Tor.
+  }
+
+  section "Email & Communication" {
+    | - [Proton Mail](https://proton.me/mail) – End-to-end encrypted email service.
+    | - [Tutanota](https://tutanota.com/) – Secure, encrypted email with open-source clients.
+    | - [Mailfence](https://mailfence.com/) – Private email suite based in Belgium.
+  }
+
+  section "Messaging Apps" {
+    | - [Signal](https://signal.org/) – End-to-end encrypted messaging and calling.
+    | - [Session](https://getsession.org/) – Anonymous messenger with no phone number required.
+    | - [Threema](https://threema.ch/) – Privacy-centric messaging app with Swiss hosting.
+  }
+
+  section "VPNs & Proxy Tools" {
+    | - [Mullvad VPN](https://mullvad.net/) – No logs, anonymous sign-up, accepts cash payments.
+    | - [Proton VPN](https://protonvpn.com/) – Privacy-focused VPN from Proton AG.
+    | - [IVPN](https://www.ivpn.net/) – Strong privacy practices and open-source clients.
+  }
+
+  section "DNS & Networking" {
+    | - [NextDNS](https://nextdns.io/) – Private, encrypted DNS with tracker blocking.
+    | - [AdGuard DNS](https://adguard-dns.io/) – Privacy-focused DNS that blocks ads and trackers.
+    | - [Cloudflare 1.1.1.1](https://1.1.1.1/) – Fast DNS with optional warp VPN.
+  }
+
+  section "Mobile Privacy" {
+    | - [GrapheneOS](https://grapheneos.org/) – Secure Android-based OS for Pixel devices.
+    | - [CalyxOS](https://calyxos.org/) – Privacy-first Android OS with Google-free defaults.
+    | - [Blokada](https://blokada.org/) – Open-source ad/tracker blocker for mobile.
+  }
+
+  section "File Encryption & Storage" {
+    | - [Cryptomator](https://cryptomator.org/) – Encrypt files before uploading to the cloud.
+    | - [Veracrypt](https://www.veracrypt.fr/) – Disk encryption tool for files, partitions, and drives.
+    | - [Tresorit](https://tresorit.com/) – Encrypted cloud storage for teams and individuals.
+  }
+
+  section "Identity & Metadata Protection" {
+    | - [SimpleLogin](https://simplelogin.io/) – Email aliasing to protect your real address.
+    | - [Firefox Relay](https://relay.firefox.com/) – Masked email forwarding.
+    | - [Anonymized](https://anonymized.io/) – Disposable identity generation.
+  }
+
+  section "Guides & Learning" {
+    | - [EFF’s Surveillance Self-Defense](https://ssd.eff.org/) – Digital security tips and tutorials.
+    | - [Security in a Box](https://securityinabox.org/en/) – Privacy guides for human rights defenders.
+    | - [Privacy Guides](https://www.privacyguides.org/) – Community-run knowledgebase for staying private.
+  }
+
+  section "Organizations & Advocacy" {
+    | - [Electronic Frontier Foundation (EFF)](https://www.eff.org/) – Digital civil liberties advocacy.
+    | - [Access Now](https://www.accessnow.org/) – Defending digital rights worldwide.
+    | - [Privacy International](https://privacyinternational.org/) – Investigates and challenges surveillance.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Internet Freedom](https://github.com/brandonhimpfen/awesome-internet-freedom)** – Tools and platforms to protect freedom online.
+    | - **[Awesome OSINT](https://github.com/brandonhimpfen/awesome-osint)** – Open source intelligence tools (some overlap with privacy).
+    | - **[Awesome Cybersecurity](https://github.com/brandonhimpfen/awesome-ctf)** – Broader security tools, including privacy-enhancing tech.
+    | - **[Awesome Selfhosted](https://github.com/brandonhimpfen/awesome-selfhosted)** – Alternatives to commercial services, often privacy-respecting.
   }
 
   section "Contribute" {
@@ -45,17 +113,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
